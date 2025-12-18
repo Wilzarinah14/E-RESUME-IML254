@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MY E-RESUME</title>
+
+<style>
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+#content {
+    position: relative;
+    z-index: 1;
+}
+
+table {
+    width: 90%;
+    margin: 28px auto;
+    margin-top: 30px;
+    background: rgba(124, 117, 184, 0.75);
+    border-collapse: collapse; 
+    table-layout: fixed;
+}
+
+td {
+    border: 6px solid DarkSlateGray;
+    padding: 20px;
+} 
+
+.menu-row td {
+    text-align: center; 
+    background: #030844; 
+    font-weight: bold;
+    color: #636DF8;
+}
+
+.menu-row a {
+    color: #636DF8;
+    text-decoration: none;
+    cursor: pointer;
+    display: block;
+}
+
+td.header {
+    border-top: 8px solid DarkSlateGray;
+    border-bottom: 8px solid DarkSlateGray;
+    background-image: url('header-bg.jpg'); 
+    background-size: cover; 
+    padding: 20px; 
+    position: relative; 
+    overflow: hidden;
+}
+
+.content-section {
+    height: 750px;
+    background: rgba(255, 255, 255, 0.85);
+    text-align: center; 
+    font-size: 30px;
+    font-family: Caslon 224;
+    
+}
+
+
+.content-center {
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column; 
+    padding: 0 50px;
+
+}
+
+.hidden-section {
+    display: none; 
+}
+
+
+</style>
+
+</head>
+
+<body>
+
+<video autoplay muted loop id="bg-video">
+    <source src="star-bg.mp4" type="video/mp4">
+</video>
+
+
+<marquee behavior="scroll" direction="left" scrollamount="10">
+  <h1 style="text-align:center; font-family:Times New Roman; color: white">
+    WELCOME TO MY E-RESUME
+  </h1>
+</marquee>
+
+
+<table>
+
+    <tr style="height:150px;">
+    <td width="15%" style="vertical-align: middle; text-align:center;">
+        <img src="profile-pic.jpg" style="width:95%; height:100%; border:3px solid white; object-fit:cover;">
+    </td>
+
+    <td colspan="6" class="header">
+        <div class="header-content">
+            <h2 style="margin:7px;"></h2>
+            <p style="margin:7px;"></p>
+        </div>
+    </td>
+</tr>
+
+        </td>
+    </tr>
+
+    <tr class="menu-row">
+        <td><a onclick="showSection('cover')">HOME</a></td>
+        <td><a onclick="showSection('about')">ABOUT</a></td>
+        <td><a onclick="showSection('education')">EDUCATION</a></td>
+        <td><a onclick="showSection('skills')">SKILLS</a></td>
+        <td><a onclick="showSection('achievement')">ACHIEVEMENT</a></td>
+        <td><a onclick="showSection('experience')">EXPERIENCE</a></td>
+        <td><a onclick="showSection('reference')">REFERENCE</a></td>
+
+    </tr>
+
+    <tr class="content-wrapper" id="cover"> 
+                <td colspan="7" class="content-section">
+            <img src="uitm-logo.png" alt="Logo Universiti Teknologi Mara" style="max-width:455px; margin-bottom: 0px;">
+            <h3>FACULTY OF INFORMATION SCIENCE</h3>
+            <h3>UNIVERSITI TEKNOLOGI MARA CAMPUS SUNGAI PETANI</h3>
+            <p>PREPARED BY:</p>
+            <p style="font-weight: bold;">WILZARINAH AFIQAH BINTI WAHIRI</p>
+            <p style="margin-top: 30px;">STUDENT ID: 2024933601</p>
+            <p style="margin-top: 30px;">COURSE: INTRODUCTION TO WEB CONTENT DEVELOPMENT (IML254)</p></h3>
+            <p>PREPARED FOR:</p>
+            <p style="font-weight: bold;">LECTURER: MAHADI MAHMOOD</p>
+            <p style="margin-top: 20px;">SUBMISSION DATE: 18 DECEMBER 2025</p>
+           </div>
+        </td>
+    </tr>
+    
+    <tr class="content-wrapper hidden-section" id="about">
+                <td colspan="7" class="content-section" style="height:650px;">
+            <h2 style="color: #432D66;">PROFESSIONAL SUMMARY</h2>
+            <p style="color: #960F2C;">I am a dedicated and motivated Library Informatics student at UiTM Sungai Petani, passionate about information management, digital resources, and library technology. I strive to develop my skills in data organization, user services, and digital library systems, aiming to contribute effectively to the modern library environment:
+            </p>
+                <h2 style="color: #352452;">ABOUT ME</h2>
+                <p style="color: #194D52;"><b>Name:</b> WILZARINAH AFIQAH BINTI WAHIRI</p>
+                <p style="color: #194D52;"><b>Age:</b> 20 YEARS OLD 
+                <p style="color: #194D52;"> <b>Date Of Birth:</b> 12/11/2005
+                <p style="color: #194D52;"><b>Religion:</b> ISLAM</p>
+                <p style="color: #194D52;"><b>Nationality:</b> MALAYSIAN</p>
+           </div>      
+        </td>
+    </tr>
+    
+    <tr class="content-wrapper hidden-section" id="education">
+                <td colspan="7" class="content-section" style="height:650px;">
+             <div class="content-center">
+                <h2 style="font-size:40px; color:black; margin-bottom: 30px;">EDUCATION</h2>      
+                <img src="smk-pic.jpg" alt="Gambar Sekolah Anda" style="max-width: 650px; margin-bottom: 20px; border: 5px solid #030844;">
+                <p style="font-size:28px; font-weight: bold; color: #030844;">SMK SERI PERMAISURI CHERAS KUALA LUMPUR</p>
+                <p style="font-size:22px; margin-top: 15px; color: #555555;">Sijil Pelajaran Malaysia (SPM): 4A 2B 1C</p>
+             </div>
+         </td>
+    </tr>
+
+    <tr class="content-wrapper hidden-section" id="skills">
+                <td colspan="7" class="content-section" style="height:650px;">
+            <div class="content-center">
+                <h2 style="font-size:45px; color:#030844; margin-bottom: 30px; margin-top: 30px;">MY SKILLS</h2>
+
+                <div style="display: flex; justify-content: space-between; width: 100%; max-width: 1000px; gap: 10px;">
+
+                    <div style="flex: 1; background-color: #9D9FA3; padding: 20px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                        <h3 style="font-size: 24px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 10px;">Technical Skills</h3>
+                        <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333;">
+                            <li>HTML</li>
+                            <li>Pyhton</li>
+                            <li>Database Design</li>
+                            <li>Basic Web Development</li>
+                         </ul>
+                    </div>
+
+                    <div style="flex: 1; background-color: #9D9FA3; padding: 20px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                        <h3 style="font-size: 24px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 10px;">Soft Skills</h3>
+                        <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333;">
+                            <li>Leadership</li>
+                            <li>Communication</li>
+                            <li>Punctual</li>
+                            <li>Presentation</li>
+                            <li>Teamwork</li>
+                        </ul>
+                    </div>
+                    
+                    <div style="flex: 1; background-color: #9D9FA3; padding: 20px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                        <h3 style="font-size: 24px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 10px;">Computer Software</h3>
+                        <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333;">
+                            <li>MySQL</li>
+                            <li>Microsoft Excel</li>
+                            <li>Adobe Photoshop</li>
+                            <li>Adobe Illustrator</li>
+                            <li>Adobe Animate</li>
+                        </ul>
+                    </div>
+                    
+                </div>
+            </div>
+        </td>          
+    </tr>
+
+    <tr class="content-wrapper hidden-section" id="achievement">
+                <td colspan="7" class="content-section" style="height:650px;">  
+             <div class="content-center"> 
+                <h2 style="font-size:40px; color:#030844; margin-bottom: 30px; margin-top: 30px;">MY ACHIEVEMENTS ദ്ദി(˵ •̀ ᴗ - ˵ ) ✧</h2>
+
+                <div style="display: flex; justify-content: space-around; width: 100%; max-width: 950px; gap: 10px;">
+
+                    <div style="flex: 1; display: flex; flex-direction: column; align-items: center;"> 
+
+                         <img src="schbb-pic.jpg" alt="Gambar SMK Bum Bum" style="max-width: 350px; height: auto; border: 5px solid #030844; border-radius: 5px; margin-bottom: 15px;">
+
+                          
+                         <div style="width: 100%; background-color: #5E6573
+; padding: 15px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                            <h3 style="font-size: 22px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 5px; text-align: center;">SMK BUM BUM, SEMPORNA SABAH</h3>
+                            <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #0E3A45
+; margin-top: 10px; margin-bottom: 0;">
+                                <li>Achieved 3rd place in a singing competition held during the Hello English Week in 2018.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div style="flex: 1; display: flex; flex-direction: column; align-items: center;">
+
+                        <img src="schsp-pic.jpg" alt="Gambar SMK Sepgaya" style="max-width: 350px; height: auto; border: 5px solid #030844; border-radius: 5px; margin-bottom: 15px;">
+
+                         
+                         <div style="width: 100%; background-color: #5E6573
+; padding: 15px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                            <h3 style="font-size: 22px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 5px; text-align: center;">SMK SEPAGAYA, LAHAD DATU SABAH</h3>
+                            <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #0E3A45
+; margin-top: 10px; margin-bottom: 0;">
+                                <li>Achieved 2nd place in a poetry recital competition held in conjunction with Malaysia’s Independence Day in 2020.</li>
+                                <li>Achieved 3rd place in a storytelling competition in conjunction with Maulidur Rasul in 2020.</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </td>
+    </tr>
+
+    <tr class="content-wrapper hidden-section" id="experience">
+                <td colspan="7" class="content-section" style="height:650px;">
+            <div class="content-center">
+                <h2 style="font-size:40px; color:#030844; margin-bottom: 30px; margin-top: 30px;">MY EXPERIENCES🫧⋆｡˚ </h2>
+
+                <div style="display: flex; width: 100%; max-width: 1000px; justify-content: center; gap: 30px;">
+
+                    <div style="display: flex; flex-direction: column; justify-content: space-around; gap: 20px; flex: 1; max-width: 200px;">
+
+                        
+                        <div style="background-color: #FFFFFF; border-radius: 50px; height: 120px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #666; text-align: center; border: 2px solid #030844;">
+                            <img src="work-pic.jpg" alt="Vanilla Crepe" style="max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 5px;">
+                        </div>
+                        
+                        <div style="background-color: #FFFFFF; border-radius: 50px; height: 120px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #666; text-align: center; border: 2px solid #030844;">
+                            <img src="work-pic2.jpg" alt="SockWorld" style="max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 5px;">
+                        </div>
+                        
+                        <div style="background-color: #FFFFFF; border-radius: 50px; height: 120px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #666; text-align: center; border: 2px solid #030844;">
+                            <img src="work-pic4.jpg" alt="Di Mari Mari" style="max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 5px;">
+                        </div>
+                        
+                        <div style="background-color: #FFFFFF; border-radius: 50px; height: 120px; display: flex; align-items: center; justify-content: center; font-size: 14px; color: #666; text-align: center; border: 2px solid #030844;">
+                            <img src="work-pic3.JPG" alt="Mercarto TRX" style="max-width: 90%; max-height: 90%; object-fit: contain; border-radius: 5px;">
+                        </div>
+                    </div>
+
+                    
+                    <div style="display: flex; flex-direction: column; justify-content: space-around; gap: 20px; flex: 3;">
+                        
+                        <div style="background-color: #7EA9D6; padding: 20px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                            <h3 style="font-size: 24px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 10px;">Vanilla Crepe KL Sentral</h3>
+                            <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333; margin-top: 10px; margin-bottom: 0;">
+                                <li>Responsible to manage daily order.</li>
+                                <li>Manage the POS system and checking transactions before the end of the shift.</li>
+                                <li>Greet customers with warmth and responsibility.</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background-color: #D69483; padding: 20px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                            <h3 style="font-size: 24px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 10px;">SockWorld IOI Mall Puchong</h3>
+                            <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333; margin-top: 10px; margin-bottom: 0;">
+                                <li>Count and record daily stock accurately.</li>
+                                <li>Arrange and organize stock neatly for daily display and restocking purposes.</li>
+                                <li>Greet customers with warmth and responsibility.</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background-color: #7EA9D6; padding: 20px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                            <h3 style="font-size: 24px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 10px;">Di Mari Mari Seri Permaisuri</h3>
+                            <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333; margin-top: 10px; margin-bottom: 0;">
+                                <li>Managed stock inventory and ensured products were well-organized and replenished.</li>
+                                <li>Manage the POS system and checking transactions before the end of the shift.
+</li>
+                                <li>Handled cashier duties and maintained store cleanliness before opening and closing.</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background-color: #D69483; padding: 20px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                            <h3 style="font-size: 24px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 10px;">Mercato TRX</h3>
+                            <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333; margin-top: 10px; margin-bottom: 0;">
+                                <li>Offered product samples to customers and approached them in a friendly and engaging manner</li>
+                                <li>Interacted warmly with customers to promote brand awareness and encourage purchases.</li>
+                                <li>Aimed to achieve high sales targets during the 2-day promotional event.</li>
+                            </ul>
+                        </div>
+                        
+                        
+    </tr>
+    <tr class="content-wrapper hidden-section" id="reference">
+                <td colspan="7" class="content-section" style="height:650px;">
+           <div class="content-center">
+                                       <h2 style="font-size:40px; color:#030844; margin-bottom: 40px; margin-top: -30px;">REFERENCES ˗ˏˋ ☏ ˎˊ˗</h2> 
+
+
+                            <div style="display: flex; flex-direction: column; width: 100%; max-width: 600px; gap: 20px;">
+
+                               
+                                                 <div style="background-color: #F1B570; padding: 15px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                        <h3 style="font-size: 20px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 5px; text-align: center;">Miss Julia (Supervisor Vanilla Crepe KL Sentral)</h3>
+                        <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333; margin-top: 10px; margin-bottom: 0;">
+                            <li>+60127226199</li>
+                        </ul>
+                    </div>
+                    
+                    <div style="background-color: #F1B570; padding: 15px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                        <h3 style="font-size: 20px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 5px; text-align: center;">Miss Macky Chong (Person In Charge SockWorld IOI Mall Puchong)</h3>
+                        <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333; margin-top: 10px; margin-bottom: 0;">
+                            <li>+60172120350</li>
+                        </ul>
+                    </div>
+                    
+                    <div style="background-color: #F1B570; padding: 15px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                        <h3 style="font-size: 20px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 5px; text-align: center;">Miss Liya (Supervisor Di Mari-Mari Seri Permaisuri)</h3>
+                        <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333; margin-top: 10px; margin-bottom: 0;">
+                            <li>+60169625452</li>
+                        </ul>
+                    </div>
+                    
+                    <div style="background-color: #F1B570; padding: 15px; border-radius: 10px; text-align: left; box-shadow: 0 4px 8px rgba(0,0,0,0.2);">
+                        <h3 style="font-size: 20px; color: #030844; margin-top: 0; border-bottom: 2px solid #030844; padding-bottom: 5px; text-align: center;">Miss Vinusha (Person In Charge Mercarto TRX)</h3>
+                        <ul style="font-size: 18px; padding-left: 20px; line-height: 1.8; color: #333; margin-top: 10px; margin-bottom: 0;">
+                            <li>+60173040891</li>
+                        </ul>
+                    </div> 
+            
+        
+
+        
+    </tr>
+
+    <tr>
+                                             <td colspan="7" style="text-align: center; padding: 10px 20px;">
+            
+            <div style="display: flex; justify-content: center; gap: 40px; font-size: 24px; font-weight: bold;">
+                
+                <a href="https://www.instagram.com/wly._zaa" target="_blank" 
+                   style="color: #636DF8; text-decoration: none;">
+                    <img src="icon-ig.png" alt="Instagram" style="width: 46px; height: 46px; vertical-align: middle;">
+                </a>
+                
+                <a href="https://www.facebook.com/wilzarinah.afiqah.3" target="_blank" 
+                   style="color: #636DF8; text-decoration: none;">
+                    <img src="icon-fb.png" alt="Facebook" style="width: 35px; height: 35px; vertical-align: middle;">
+                </a>
+                
+                <a href="https://t.me/wzryn" target="_blank" 
+                   style="color: #636DF8; text-decoration: none;">
+                    <img src="tele-icon.png" alt="Telegram" style="width: 45px; height: 45px; vertical-align: middle;">
+                </a>
+                
+            </div>
+                
+            </div>
+        </td>
+    </tr>    </tr>
+
+    <tr>
+        <td colspan="7" style="text-align: center; font-size: 16px; line-height: 1.5;">
+            <p style="margin: 5px 0;">This website are for the purpose of assignment on HTML only.</p>
+            Copyright © 2025 Wilzarinah Afiqah Binti Wahiri
+            <p style="margin: 5px 0;">Last Updated: 18 December 2025</p>
+    </tr>
+
+</table>
+
+
+<script>
+    function showSection(sectionId) {
+        var sections = document.querySelectorAll('.content-wrapper');
+        sections.forEach(function(section) {
+            section.classList.add('hidden-section');
+        });
+
+        var targetSection = document.getElementById(sectionId);
+        if (targetSection) {
+            targetSection.classList.remove('hidden-section');
+        }
+    }
+</script>
+
+
+</body>
+</html>
